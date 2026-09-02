@@ -14,4 +14,4 @@ passwords_vault.enc
 Thumbs.db
 dist/
 build/
-.env
+config.bat
